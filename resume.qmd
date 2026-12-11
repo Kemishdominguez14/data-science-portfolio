@@ -1,89 +1,74 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Kemish Dominguez's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Kemish Dominguez
+Finance student · Business Analytics · Data Science
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:dom23017@byui.edu">dom23017@byui.edu</a>
+| <a href="https://www.linkedin.com/in/kemish-domínguez-reyes">LinkedIn</a>
+| <a href="https://www.hellokemish.com">hellokemish.com</a>
 </div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Coursework complete: April 2027`
+__Brigham Young University – Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- B.S. in Finance · Minor in Business Analytics · Data Science Certificate
+- GPA: 3.5 / 4.0
+- Available for internships April–August 2027
 
 
+## Skills & Languages
 
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- **Excel:** budgeting, financial tracking, pivot tables, VLOOKUP, VBA
+- **Power BI:** DAX, dashboards, data modeling
+- **SQL:** queries, joins, aggregation
+- **Other tools:** Google Sheets, Canva, Python (basic)
+- **Languages:** Spanish (native), English (C2 Proficient)
 
 
-## Occupation
+## Finance & Project Experience
 
-`1600`
-__Royal Mint__, London
+`2026 – Present`
+__Co-Founder — New Earth Yerba Mate__
 
-- Warden
-- Minted coins
+- **Pricing & Forecasting:** Plan product costs and pricing, and build sales forecasts to decide the best way to sell.
+- **Inventory:** Track inventory levels to plan restocking.
+- **E-commerce:** Built the company website with a bilingual (English/Spanish) shopping cart and Venmo checkout.
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+`Jan 2025 – Apr 2025`
+__Project Manager — White Pine Family Counseling__, Rexburg, ID
+
+- **Budgeting:** Managed a $50,000 office remodel budget end-to-end, achieving 100% cost alignment through detailed cost tracking.
+- **Cost Analysis:** Conducted on-site cost analysis and measurements to identify potential overruns and inform capital investment decisions.
+- **Procurement:** Coordinated pricing and labor inputs with 5 external contractors, evaluating quotes to control spend.
 
 
+## Work Experience
 
-<!-- ### Footer
+`Mar 2025 – Present`
+__Worldwide Online Scheduling Assistant — BYU-Idaho__, Rexburg, ID
 
-Last updated: May 2013 -->
+- **Data Accuracy:** Process 50+ instructor contract addendums per term, verifying credit-hour accuracy to reduce errors.
+- **Reporting:** Maintain high-volume contract datasets in Excel and Google Sheets to support scheduling decisions.
+- **Communication:** Lead weekly correspondence with 20–40 instructors, communicating requirements clearly across stakeholders.
+
+`Mar 2025 – Sep 2025`
+__Operations Assistant — BYU-Idaho__, Rexburg, ID
+
+- **Customer Service:** Resolved 20–30 daily inquiries for 400+ residents via phone and email.
+- **Operations:** Tracked 10–15 weekly requests to timely resolution, maintaining service metrics.
+- **Design:** Designed digital communication materials in Canva to improve resident communication.
+
+
+## Certifications
+
+`2024`
+EF SET English Certificate (C2)
+
+`2024`
+How to Become a Successful Interpreter (CPD)
