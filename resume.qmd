@@ -2,7 +2,6 @@
 layout: cv
 title: Kemish Dominguez's Resume
 ---
-# Kemish Dominguez
 Finance student · Business Analytics · Data Science
 
 <div id="webaddress">
@@ -27,7 +26,7 @@ __Brigham Young University – Idaho__, Rexburg, ID
 - **Excel:** budgeting, financial tracking, pivot tables, VLOOKUP, VBA
 - **Power BI:** DAX, dashboards, data modeling
 - **SQL:** queries, joins, aggregation
-- **Other tools:** Google Sheets, Canva, Python (basic)
+- **Other tools:** Google Sheets, Canva, Python (beginner: Polars, lets-plot, scikit-learn), Git & GitHub
 - **Languages:** Spanish (native), English (C2 Proficient)
 
 
